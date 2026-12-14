@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#070b14">
+<title>情久配置 · Shizuku 安装与演示</title>
+<style>
+  :root{
+    --bg:#070b14;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.10);
+    --text:#eaf2ff;--sub:rgba(234,242,255,.55);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0}
+  body{
+    min-height:100vh;
+    background:
+      radial-gradient(1100px 620px at 50% -12%, rgba(77,163,255,.22), transparent 62%),
+      radial-gradient(900px 520px at 100% 108%, rgba(124,107,255,.16), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    padding:clamp(24px,4.6vw,48px) clamp(16px,4vw,40px) 64px;
+    display:flex;flex-direction:column;align-items:center;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{text-align:center;margin-bottom:clamp(20px,3.4vw,32px);width:100%;max-width:1100px}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;
+    background:rgba(77,163,255,.12);border:1px solid rgba(77,163,255,.28);
+    color:#9ccbff;font-size:13px;letter-spacing:.04em;margin-bottom:16px;
+  }
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:#4da3ff;box-shadow:0 0 10px 2px rgba(77,163,255,.8);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  h1{
+    margin:0 0 10px;font-size:clamp(24px,4.8vw,38px);font-weight:800;letter-spacing:-.02em;
+    background:linear-gradient(120deg,#ffffff 10%,#9ccbff 55%,#b3a6ff 95%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{margin:0;color:var(--sub);font-size:clamp(13px,2.4vw,15px);letter-spacing:.02em}
+
+  .wrap{width:100%;max-width:1100px;display:flex;flex-direction:column;gap:clamp(16px,2.4vw,26px)}
+
+  /* 顶部 APK */
+  .dl-hero{
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+    padding:clamp(16px,2.4vw,22px);border-radius:22px;
+    background:linear-gradient(135deg,rgba(77,163,255,.16),rgba(124,107,255,.10));
+    border:1px solid rgba(77,163,255,.28);
+    box-shadow:0 18px 46px -22px rgba(40,110,255,.7), inset 0 1px 0 rgba(255,255,255,.08);
+  }
+  .app-icon{
+    width:60px;height:60px;flex:0 0 60px;border-radius:17px;
+    background:linear-gradient(140deg,#4da3ff,#7c6bff 65%,#9a6bff);
+    display:flex;align-items:center;justify-content:center;
+    font-size:26px;font-weight:800;color:#fff;
+    box-shadow:0 10px 22px -8px rgba(90,140,255,.9), inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .app-info{flex:1 1 190px;min-width:0}
+  .app-name{font-size:clamp(16px,2.8vw,19px);font-weight:700;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .ver{font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.12);color:#cfe2ff;letter-spacing:.04em}
+  .app-sub{margin-top:5px;font-size:12.5px;color:var(--sub);letter-spacing:.02em}
+  .dl-btn{
+    display:inline-flex;align-items:center;gap:8px;justify-content:center;text-decoration:none;color:#fff;
+    font-size:14.5px;font-weight:700;letter-spacing:.02em;padding:13px 24px;border-radius:14px;white-space:nowrap;
+    background:linear-gradient(135deg,#4da3ff,#6b7bff 60%,#8a6bff);
+    box-shadow:0 12px 26px -12px rgba(77,140,255,.95), inset 0 1px 0 rgba(255,255,255,.3);
+    transition:transform .2s, filter .3s, box-shadow .3s;
+  }
+  .dl-btn:hover{filter:brightness(1.08);box-shadow:0 16px 34px -12px rgba(77,140,255,1)}
+  .dl-btn:active{transform:scale(.975)}
+  .dl-btn svg{width:17px;height:17px}
+
+  .sec-title{display:flex;align-items:center;gap:10px;margin:2px 4px -2px}
+  .sec-title h2{margin:0;font-size:15.5px;font-weight:700;letter-spacing:.02em}
+  .sec-title span{font-size:12.5px;color:var(--sub)}
+
+  .grid{
+    width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:clamp(16px,2.4vw,26px);
+  }
+  @media (max-width:760px){ .grid{grid-template-columns:1fr} }
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:0 18px 50px -20px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.05);
+    display:flex;flex-direction:column;gap:12px;
+    transition:transform .35s cubic-bezier(.2,.7,.2,1), border-color .35s, box-shadow .35s;
+  }
+  .card:hover{transform:translateY(-4px);border-color:rgba(77,163,255,.32);box-shadow:0 26px 60px -22px rgba(40,110,255,.45), inset 0 1px 0 rgba(255,255,255,.06)}
+
+  .frame{
+    position:relative;border-radius:16px;overflow:hidden;background:#000;
+    aspect-ratio:9/16;max-height:64vh;margin:0 auto;width:100%;
+    border:1px solid rgba(255,255,255,.06);
+  }
+  .frame video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+  .tag{
+    position:absolute;top:10px;left:10px;z-index:2;padding:5px 10px;border-radius:999px;
+    font-size:12px;letter-spacing:.05em;background:rgba(7,11,20,.62);
+    border:1px solid rgba(255,255,255,.16);color:#cfe2ff;
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  }
+  .meta{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 4px}
+  .name{font-size:15px;font-weight:600;letter-spacing:.01em}
+  .len{font-size:12.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+
+  .dl{
+    display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;
+    font-size:14.5px;font-weight:600;letter-spacing:.02em;padding:13px 16px;border-radius:14px;
+    background:linear-gradient(135deg,#4da3ff,#6b7bff 60%,#8a6bff);
+    box-shadow:0 12px 26px -12px rgba(77,140,255,.9), inset 0 1px 0 rgba(255,255,255,.28);
+    transition:transform .2s, box-shadow .3s, filter .3s;
+  }
+  .dl:hover{filter:brightness(1.08);box-shadow:0 16px 32px -12px rgba(77,140,255,1)}
+  .dl:active{transform:scale(.975)}
+  .dl svg{width:17px;height:17px}
+
+  .back{
+    margin-top:clamp(20px,3.4vw,32px);display:inline-flex;align-items:center;gap:8px;
+    padding:12px 22px;border-radius:14px;text-decoration:none;color:#cfe2ff;font-size:14px;font-weight:600;
+    background:rgba(255,255,255,.04);border:1px solid var(--line);
+    transition:border-color .3s, background .3s, transform .2s;
+  }
+  .back:hover{border-color:rgba(77,163,255,.35);background:rgba(77,163,255,.08);transform:translateY(-2px)}
+
+  footer{margin-top:16px;color:rgba(234,242,255,.34);font-size:12.5px;text-align:center;line-height:1.9}
+  footer b{color:rgba(234,242,255,.6);font-weight:600}
+</style>
+</head>
+<body>
+  <header>
+    <div class="badge"><span class="dot"></span>情久配置 · Shizuku 专区</div>
+    <h1>Shizuku 安装与激活</h1>
+    <p class="sub">先下载安装包，再跟着下面两段演示操作</p>
+  </header>
+
+  <div class="wrap">
+    <section class="dl-hero">
+      <div class="app-icon">S</div>
+      <div class="app-info">
+        <div class="app-name">Shizuku <span class="ver">v13.5.4</span></div>
+        <div class="app-sub">授权服务端 · 3.3 MB · 情久配置依赖它获取系统权限</div>
+      </div>
+      <a class="dl-btn" href="#" data-href="shizuku.apk" download="Shizuku-13.5.4.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+        下载 Shizuku
+      </a>
+    </section>
+
+    <div class="sec-title"><h2>激活演示</h2><span>点播放器在线观看，也可单独下载</span></div>
+
+    <main class="grid">
+      <section class="card">
+        <div class="frame">
+          <span class="tag">演示 01</span>
+          <video data-src="videos/demo1.mp4" controls playsinline preload="metadata"></video>
+        </div>
+        <div class="meta">
+          <span class="name">Shizuku 激活 · 第一段</span>
+          <span class="len">01:11 · 7.9 MB</span>
+        </div>
+        <a class="dl" href="#" data-href="videos/demo1.mp4" download="情久配置-演示01.mp4">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+          下载这段视频
+        </a>
+      </section>
+
+      <section class="card">
+        <div class="frame">
+          <span class="tag">演示 02</span>
+          <video data-src="videos/demo2.mp4" controls playsinline preload="metadata"></video>
+        </div>
+        <div class="meta">
+          <span class="name">Shizuku 激活 · 第二段</span>
+          <span class="len">01:08 · 8.2 MB</span>
+        </div>
+        <a class="dl" href="#" data-href="videos/demo2.mp4" download="情久配置-演示02.mp4">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+          下载这段视频
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <a class="back" href="#" data-href="index.html">← 返回情久配置下载页</a>
+
+  <footer>
+    安装 Shizuku 后按视频步骤激活，再回情久配置授权即可<br>
+    情久配置 · 稳定奔放
+  </footer>
+
+  <script>
+  (function () {
+    var sc = new URLSearchParams(location.search).get('sharecode');
+    var q = sc ? ('?sharecode=' + encodeURIComponent(sc)) : '';
+    document.querySelectorAll('video[data-src]').forEach(function (v) {
+      v.src = v.getAttribute('data-src') + q;
+    });
+    document.querySelectorAll('a[data-href]').forEach(function (a) {
+      a.href = a.getAttribute('data-href') + q;
+    });
+  })();
+  </script>
+</body>
+</html>
