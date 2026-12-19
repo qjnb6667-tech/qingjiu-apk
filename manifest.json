@@ -1,5 +1,26 @@
 {
-  "1": {"name": "方案一.zip", "human": "方案一", "url": "", "size": 0, "sha256": "", "enc": ""},
-  "2": {"name": "方案二.zip", "human": "方案二", "url": "", "size": 0, "sha256": "", "enc": ""},
-  "3": {"name": "方案三.zip", "human": "方案三", "url": "", "size": 0, "sha256": "", "enc": ""}
+  "1": {
+    "name": "方案一.zip",
+    "human": "方案一",
+    "url": "https://download-default-cdn.cjjd15.com:30443/user-other-free-download-cdn.123295.com/123-283/256beaf3/1850076125-0/256beaf3745c9f69b320daedff26d11b/c-m12?bzp=0&bi=1517626492&v=5&t=1798308132&ur=vvpgviegaangveb&urn=0&r=XZP820&bzc=1&bzs=313835303037363132353a323a323a353530383231383236&s=1798308132fdf845abec24f8871052730897fb4312&filename=%E8%BD%AF%E9%94%81%EF%BC%88%E5%8F%AA%E8%83%BD%E6%89%93%E5%9C%B0%E9%93%81%EF%BC%89.zip&cache_type=2&x-mf-biz-cid=1f5f6d42-6387-4902-88e3-8c3a89df7b0a&auto_redirect=0&ndcp=1",
+    "size": 550821826,
+    "sha256": "bfa7eb173f638370454bb8f27bf989f3521fd3d038f2ab42f34ee23e39d7c8f3",
+    "enc": ""
+  },
+  "2": {
+    "name": "方案二.zip",
+    "human": "方案二",
+    "url": "",
+    "size": 0,
+    "sha256": "",
+    "enc": ""
+  },
+  "3": {
+    "name": "方案三.zip",
+    "human": "方案三",
+    "url": "",
+    "size": 0,
+    "sha256": "",
+    "enc": ""
+  }
 }
