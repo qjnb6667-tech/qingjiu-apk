@@ -2,18 +2,28 @@
   "1": {
     "name": "软锁（只能打地铁）.zip",
     "human": "525.3 MB",
-    "url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/5UUPtxfmTE",
-    "size": 550821826,
-    "sha256": "bfa7eb173f638370454bb8f27bf989f3521fd3d038f2ab42f34ee23e39d7c8f3",
-    "enc": ""
+    "url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/CwqNc5kbxl",
+    "size": 550821852,
+    "sha256": "cc08a94d1ffec24c4aa19d7c8f4bb7214b18b0942183dd67215f4bc8a17fecbe",
+    "enc": "qje2",
+    "qje_url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/CwqNc5kbxl",
+    "qje_sha256": "cc08a94d1ffec24c4aa19d7c8f4bb7214b18b0942183dd67215f4bc8a17fecbe",
+    "qje_size": 550821852,
+    "plain_sha256": "bfa7eb173f638370454bb8f27bf989f3521fd3d038f2ab42f34ee23e39d7c8f3",
+    "plain_size": 550821826
   },
   "2": {
     "name": "强锁.zip",
     "human": "525.3 MB",
-    "url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/wYtnKmMRpZ",
-    "size": 550825882,
-    "sha256": "b3d30ee6a0b03a4462a3fa0f291939cc12c941ed7602ff051b5c3517c3979748",
-    "enc": ""
+    "url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/tlygbmyBfW",
+    "size": 550825908,
+    "sha256": "07e38b2b5e89beee9c0e8c0aff3ced65725573a5dd079c2a929c1072fe34e9b7",
+    "enc": "qje2",
+    "qje_url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/tlygbmyBfW",
+    "qje_sha256": "07e38b2b5e89beee9c0e8c0aff3ced65725573a5dd079c2a929c1072fe34e9b7",
+    "qje_size": 550825908,
+    "plain_sha256": "b3d30ee6a0b03a4462a3fa0f291939cc12c941ed7602ff051b5c3517c3979748",
+    "plain_size": 550825882
   },
   "3": {
     "name": "",
