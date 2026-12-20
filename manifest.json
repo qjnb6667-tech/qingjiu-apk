@@ -2,32 +2,32 @@
   "1": {
     "name": "软锁（只能打地铁）.zip",
     "human": "525.3 MB",
-    "url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/Y34NFS8Xhv",
+    "url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan1.qje?sharecode=4XXEFSTZC5",
     "size": 550821826,
     "sha256": "bfa7eb173f638370454bb8f27bf989f3521fd3d038f2ab42f34ee23e39d7c8f3",
     "enc": "qje3",
-    "qje_url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/Y34NFS8Xhv",
+    "qje_url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan1.qje?sharecode=4XXEFSTZC5",
     "qje_sha256": "d0f3b55953307c7182d16956e003d5673b411deceb73ce1bbdb76377474a4889",
     "qje_size": 550821852,
     "plain_sha256": "bfa7eb173f638370454bb8f27bf989f3521fd3d038f2ab42f34ee23e39d7c8f3",
     "plain_size": 550821826,
     "pkg_ec_pub": "3059301306072a8648ce3d020106082a8648ce3d03010703420004dac161e7a84879b8a6ed70f5ec03cf1f444404240ead072217158a4b70c9de62866899cc66a7cca4735847077bac15a5d9168eb177f14c7a1eb5bd55cd6de032",
-    "sig": "304502201fac5baa29122dbaa681b333127b99b3510b106a43b9eb1fd695235049bba87b022100b7844de64076073a0f49aa9df513d962dd7bd66d236edfed8f531d00f8bf56ef"
+    "sig": "30440220627d4db37cd95ec76a4ee0a5762c24d02bf68b426af36c34774304dfab0565cb02206d42a4ebfa2b86c487a9d111f20fb62b54e7e33563db6c7dc992888d2ccd5c19"
   },
   "2": {
     "name": "强锁.zip",
     "human": "525.3 MB",
-    "url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/koupBcm7Fs",
+    "url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan2.qje?sharecode=4XXEFSTZC5",
     "size": 550825882,
     "sha256": "b3d30ee6a0b03a4462a3fa0f291939cc12c941ed7602ff051b5c3517c3979748",
     "enc": "qje3",
-    "qje_url": "https://smh2mf8nq7i9cemv.gz-c2.smhshare.com/s/koupBcm7Fs",
+    "qje_url": "https://a0e0f60c1d293ac8c.app.workbuddy.host/plan2.qje?sharecode=4XXEFSTZC5",
     "qje_sha256": "8aeef29270de951d5489421bf0283e54eedce2b0d9a4224fcdedef9790011723",
     "qje_size": 550825908,
     "plain_sha256": "b3d30ee6a0b03a4462a3fa0f291939cc12c941ed7602ff051b5c3517c3979748",
     "plain_size": 550825882,
     "pkg_ec_pub": "3059301306072a8648ce3d020106082a8648ce3d03010703420004dac161e7a84879b8a6ed70f5ec03cf1f444404240ead072217158a4b70c9de62866899cc66a7cca4735847077bac15a5d9168eb177f14c7a1eb5bd55cd6de032",
-    "sig": "304502201fc6566a4aa8081ea1962037182270e2099c3a8ac6dd74c0a0e6efeea90a0526022100e57e26010eeefc7cb9c29b9ee86e2cdcdd575d57e4d225f8cbf819bd5f097d90"
+    "sig": "304402203ab3c811b8af79610cc8f8820c3295d545f1952fd446b12367e458821cdec4fc022033d6b95f3def880fe71f1cd92f5ca1b237b11e5c2dba2765eeb72e6ec8ba4ada"
   },
   "3": {
     "name": "",
